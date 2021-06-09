@@ -10,12 +10,7 @@ _**Term = Kitty**_
 WMs
 * i3      
 771Mib
-* bspwm   
-  
-* dwm     
- 
-* openbox 
-
+(More WMs will be added soon)
 
 DEs
 * _**XFCE**_     
