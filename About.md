@@ -6,10 +6,15 @@
 On the creators system, reifetch used the following amounts of ram with no other applications opened in the background. Testing was conducted across several different DEs and WMs
 
 WMs
-* i3 771Mib
-* bspwm 
-* dwm
-* openbox
+* i3      - 771Mib
+* bspwm   -  
+* dwm     - 
+* openbox -
+*
 
 DEs
-* KDE 1180Mib / 1.18Gib
+* XFCE     - ~1144Mib / 1.14Gib
+* KDE      - ~1180Mib / 1.18Gib
+* Cinnamon -
+* 
+*
