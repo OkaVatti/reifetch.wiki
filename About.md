@@ -5,16 +5,28 @@
 
 On the creators system, reifetch used the following amounts of ram with no other applications opened in the background. Testing was conducted across several different DEs and WMs
 
+_**Term = Kitty**_
+
 WMs
-* i3      - 771Mib
-* bspwm   -  
-* dwm     - 
-* openbox -
-*
+* i3      
+771Mib
+* bspwm   
+  
+* dwm     
+ 
+* openbox 
+
 
 DEs
-* XFCE     - ~1144Mib / 1.14Gib
-* KDE      - ~1180Mib / 1.18Gib
-* Cinnamon -
-* 
-*
+* _**XFCE**_     
+~1144Mib / ~1.14Gib
+
+* _**KDE**_      
+~1180Mib / ~1.15Gib
+
+* _**Cinnamon**_      
+~1574Mib / ~1.54Gib
+
+* _"**Gnome** is bloat so we're not testing it out"_
+
+(Note: the `~` symbol is being used to show estimates. This is being used because Mib usage and Gib usage kept showing separate results. This is probably because of how the `--memory_unit` option ends up using a few hundred more Mibs. Remember that this is only the creators PC, your results may vary. )
