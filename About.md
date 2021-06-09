@@ -19,7 +19,7 @@ WMs
 
 DEs
 * _**XFCE**_     
-~1144Mib / ~1.14Gib
+~1058Mib / ~1.03Gib
 
 * _**KDE**_      
 ~1180Mib / ~1.15Gib
